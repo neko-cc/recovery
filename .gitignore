@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# PyInstaller
+*.spec
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+recovery.log
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Virtual env
+venv/
+.venv/
+
+# Claude Code
+.claude/
